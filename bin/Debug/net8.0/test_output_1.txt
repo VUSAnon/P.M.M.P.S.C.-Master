@@ -1,0 +1,27 @@
+ษออออออออออออออออออออออออออออออออออออออออออออออป
+บ         MASTER - Number Guessing Game        บ
+ศออออออออออออออออออออออออออออออออออออออออออออออผ
+  Secret number : 644
+  Agent count   : 2
+  CPU cores     : 16
+ฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤ
+[12:04:54.710] Launched Agent 1  Core 0
+[12:04:54.739] Launched Agent 2  Core 1
+ฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤ
+Waiting for agents to connect to pipe...
+[12:04:55.019] All 2 agent(s) connected.
+
+[12:04:55.023] Agent 1 guessed the number 644.
+         ภฤ Elapsed: 417 ms
+
+  ?  Winner: Agent 1  ?
+
+[12:04:55.028] Agent 2 guessed the number 644.
+         ภฤ Elapsed: 307 ms
+ฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤ
+Final timing summary:
+  Agent 1 :    417 ms  WINNER
+  Agent 2 :    307 ms
+
+Press any key to exit...
+

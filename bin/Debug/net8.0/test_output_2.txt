@@ -1,0 +1,35 @@
+ÉÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍ»
+º         MASTER - Number Guessing Game        º
+ÈÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍ¼
+  Secret number : 652
+  Agent count   : 4
+  CPU cores     : 16
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+[12:05:07.252] Launched Agent 1  Core 0
+[12:05:07.278] Launched Agent 2  Core 1
+[12:05:07.297] Launched Agent 3  Core 2
+[12:05:07.317] Launched Agent 4  Core 3
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+Waiting for agents to connect to pipe...
+[12:05:07.717] All 4 agent(s) connected.
+
+[12:05:07.721] Agent 2 guessed the number 652.
+         ÀÄ Elapsed: 461 ms
+
+  ?  Winner: Agent 2  ?
+
+[12:05:07.723] Agent 4 guessed the number 652.
+         ÀÄ Elapsed: 424 ms
+[12:05:07.723] Agent 3 guessed the number 652.
+         ÀÄ Elapsed: 443 ms
+[12:05:07.723] Agent 1 guessed the number 652.
+         ÀÄ Elapsed: 522 ms
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+Final timing summary:
+  Agent 1 :    522 ms
+  Agent 2 :    461 ms  WINNER
+  Agent 3 :    443 ms
+  Agent 4 :    424 ms
+
+Press any key to exit...
+M

@@ -1,0 +1,14 @@
+C:\Users\esger\Documents\Vusa\OOP\MultiAgentTask\Master\bin\Debug\net8.0\Master.exe
+C:\Users\esger\Documents\Vusa\OOP\MultiAgentTask\Master\bin\Debug\net8.0\Master.deps.json
+C:\Users\esger\Documents\Vusa\OOP\MultiAgentTask\Master\bin\Debug\net8.0\Master.runtimeconfig.json
+C:\Users\esger\Documents\Vusa\OOP\MultiAgentTask\Master\bin\Debug\net8.0\Master.dll
+C:\Users\esger\Documents\Vusa\OOP\MultiAgentTask\Master\bin\Debug\net8.0\Master.pdb
+C:\Users\esger\Documents\Vusa\OOP\MultiAgentTask\Master\obj\Debug\net8.0\Master.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\esger\Documents\Vusa\OOP\MultiAgentTask\Master\obj\Debug\net8.0\Master.AssemblyInfoInputs.cache
+C:\Users\esger\Documents\Vusa\OOP\MultiAgentTask\Master\obj\Debug\net8.0\Master.AssemblyInfo.cs
+C:\Users\esger\Documents\Vusa\OOP\MultiAgentTask\Master\obj\Debug\net8.0\Master.csproj.CoreCompileInputs.cache
+C:\Users\esger\Documents\Vusa\OOP\MultiAgentTask\Master\obj\Debug\net8.0\Master.dll
+C:\Users\esger\Documents\Vusa\OOP\MultiAgentTask\Master\obj\Debug\net8.0\refint\Master.dll
+C:\Users\esger\Documents\Vusa\OOP\MultiAgentTask\Master\obj\Debug\net8.0\Master.pdb
+C:\Users\esger\Documents\Vusa\OOP\MultiAgentTask\Master\obj\Debug\net8.0\Master.genruntimeconfig.cache
+C:\Users\esger\Documents\Vusa\OOP\MultiAgentTask\Master\obj\Debug\net8.0\ref\Master.dll
